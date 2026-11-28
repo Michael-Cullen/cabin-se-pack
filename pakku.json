@@ -1,9 +1,8 @@
 {
-    "name": "CABIN",
-    "version": "DEV",
-    "release_type": "release",
-    "description": "Create: Above and Beyond In Newer",
-    "author": "Pansmith",
+    "name": "CABIN Saluki Edition",
+    "version": "0.0.1",
+    "description": "A fork of CABIN (Create: Above and Beyond In Newer) by Pansmith, for one long-lived shared world",
+    "author": "Michael Cullen (fork); Pansmith (CABIN)",
     "overrides": [
         "config",
         "defaultconfigs",
@@ -50,6 +49,157 @@
         "probejs": {
             "side": "CLIENT",
             "export": false
+        },
+        "biomes-o-plenty": {
+            "update_strategy": "NONE"
+        },
+        "terrablender": {
+            "update_strategy": "NONE"
+        },
+        "lithostitched": {
+            "update_strategy": "NONE"
+        },
+        "integrated-api": {
+            "update_strategy": "NONE"
+        },
+        "quark": {
+            "update_strategy": "NONE"
+        },
+        "zeta": {
+            "update_strategy": "NONE"
+        },
+        "thermal-foundation": {
+            "update_strategy": "NONE"
+        },
+        "yungs-api": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-desert-temples": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-dungeons": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-end-island": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-jungle-temples": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-mineshafts-forge": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-nether-fortresses": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-ocean-monuments": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-strongholds": {
+            "update_strategy": "NONE"
+        },
+        "yungs-better-witch-huts": {
+            "update_strategy": "NONE"
+        },
+        "yungs-bridges": {
+            "update_strategy": "NONE"
+        },
+        "yungs-extras": {
+            "update_strategy": "NONE"
+        },
+        "dungeon-crawl": {
+            "update_strategy": "NONE"
+        },
+        "trials-chambers-reuploaded": {
+            "update_strategy": "NONE"
+        },
+        "applied-energistics-2": {
+            "update_strategy": "NONE"
+        },
+        "ae2-meteor-mixin": {
+            "update_strategy": "NONE"
+        },
+        "tinkers-construct": {
+            "update_strategy": "NONE"
+        },
+        "mantle": {
+            "update_strategy": "NONE"
+        },
+        "occultism": {
+            "update_strategy": "NONE"
+        },
+        "supplementaries": {
+            "update_strategy": "NONE"
+        },
+        "selene": {
+            "update_strategy": "NONE"
+        },
+        "aquaculture": {
+            "update_strategy": "NONE"
+        },
+        "commandstructures": {
+            "update_strategy": "NONE"
+        },
+        "lootr": {
+            "update_strategy": "NONE"
+        },
+        "geckolib": {
+            "update_strategy": "NONE"
+        },
+        "farmers-delight": {
+            "update_strategy": "NONE"
+        },
+        "kubejs": {
+            "update_strategy": "NONE"
+        },
+        "rhino": {
+            "update_strategy": "NONE"
+        },
+        "kubejs-create": {
+            "update_strategy": "NONE"
+        },
+        "kubejs-thermal": {
+            "update_strategy": "NONE"
+        },
+        "kubejs-additions": {
+            "update_strategy": "NONE"
+        },
+        "lootjs": {
+            "update_strategy": "NONE"
+        },
+        "occultism-kubejs": {
+            "update_strategy": "NONE"
+        },
+        "ponder": {
+            "update_strategy": "NONE"
+        },
+        "create": {
+            "update_strategy": "NONE"
+        },
+        "ad-astra": {
+            "update_strategy": "NONE"
+        },
+        "botarium": {
+            "update_strategy": "NONE"
+        },
+        "resourceful-lib": {
+            "update_strategy": "NONE"
+        },
+        "sophisticated-core": {
+            "update_strategy": "NONE"
+        },
+        "sophisticated-storage": {
+            "update_strategy": "NONE"
+        },
+        "sophisticated-backpacks": {
+            "update_strategy": "NONE"
+        },
+        "functional-storage": {
+            "update_strategy": "NONE"
+        },
+        "ender-storage-1-8": {
+            "update_strategy": "NONE"
         }
-    }
+    },
+    "export_server_side_projects_to_client": true
 }
