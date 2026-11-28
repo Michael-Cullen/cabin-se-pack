@@ -2,6 +2,16 @@
 
 Versions are `SE vMAJOR.MINOR.PATCH`, tagged `se-vX.Y.Z`. Before 1.0, `0.0.x` is an untested candidate and `0.x.0` is a batch that passed its checks. `CHANGELOG.md` is upstream CABIN's.
 
+## [0.0.3] (unreleased): Batch 1, the land
+
+World generation. Needs a new world.
+
+- **Added:** Tectonic 3.0.17 (terrain), Streams Reflowing 2.17.5 (flowing rivers), Create: The Factory Must Grow 1.0.2f (world-gen side only: its recipes come in Batch 3), Create: Rock & Stone 1.3.1 (ore deposits; the miner comes in Batch 3). All four pinned.
+- **Configs:** `config/tectonic.json` (biome scales 0.125, erosion 0.2, vertical scale 1.5, height up to Y 640), `config/streamsreflowing.properties` (terrain accuracy HIGH, watersheds 1,536 blocks, no river-biome strips), `config/tfmg-common.toml` (infinite oil deposits).
+- **World gen** (`kubejs/server_scripts/se/worldgen.js`): Thermal's oil sand and niter ore off; TFMG's ores and striated layers off; TFMG oil only in oceans, badlands and deserts; Ad Astra's overworld oil wells off.
+- **Deposits** (`kubejs/startup_scripts/se/rock_and_stone.js`): coal, iron, copper, zinc, gold, lapis, lead and nickel in the overworld; cobalt, gold and quartz in the Nether. Silver, redstone and tin off.
+- **Shortcuts closed with the jars** (`kubejs/server_scripts/se/batch1_recipes_tags.js`): the Miner Bearing's day-one recipe, Thermal's crude-oil refinery recipe, and every fuel but CABIN's own in `ad_astra:fuel`.
+
 ## [0.0.2] (unreleased): Batch 0, the baseline
 
 Safety and performance bumps. No gameplay changes.
