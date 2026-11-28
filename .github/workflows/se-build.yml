@@ -1,0 +1,95 @@
+# SE's build. Upstream's build-release.yml only runs in ThePansmith's repo, so it stays untouched
+# (that keeps upstream merges clean) and this file does the work for the fork.
+#
+# - Pull requests to main: show the lock changes (pakku diff) and check the pack still exports.
+# - Tags se-vX.Y.Z: publish a GitHub release with the CurseForge zip (manifest and overrides only).
+#
+# The server-pack zip holds jars that forbid redistribution. It is deleted straight after export
+# and never uploaded, attached or cached.
+
+name: SE build
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    tags: ["se-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PAKKU_SHA256: 4fdbd8423698b59d19d71195dcde1b65da6432b6d67ea38fc74aefd9062aa201  # Pakku 1.5.0
+
+jobs:
+  build:
+    name: Diff and export
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5.0.0
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Check the committed Pakku is 1.5.0
+        run: echo "${PAKKU_SHA256}  pakku.jar" | sha256sum -c -
+
+      - name: Check the tag matches pakku.json
+        if: startsWith(github.ref, 'refs/tags/se-v')
+        run: |
+          version=$(jq -r .version pakku.json)
+          tag="${GITHUB_REF_NAME#se-v}"
+          if [ "$version" != "$tag" ]; then
+            echo "::error::Tag ${GITHUB_REF_NAME} doesn't match pakku.json version ${version}" && exit 1
+          fi
+
+      - name: Lock changes against main
+        if: github.event_name == 'pull_request'
+        run: |
+          git show "origin/${{ github.base_ref }}:pakku-lock.json" > base-lock.json
+          java -jar pakku.jar diff -v --markdown lock-diff.md base-lock.json pakku-lock.json || true
+          {
+            echo "## Lock changes"
+            if [ -s lock-diff.md ]; then cat lock-diff.md; else echo "None."; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Export
+        run: java -jar pakku.jar export
+
+      - name: Delete the server pack (never published)
+        run: rm -rf build/serverpack
+
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: curseforge-zip
+          path: build/curseforge/*.zip
+          if-no-files-found: error
+          retention-days: 14
+
+  release:
+    name: GitHub release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/se-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5.0.0
+        with:
+          name: curseforge-zip
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          prerelease=""
+          case "${GITHUB_REF_NAME}" in se-v0.*) prerelease="--prerelease" ;; esac
+          gh release create "${GITHUB_REF_NAME}" ./*.zip \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "CABIN: Saluki Edition ${GITHUB_REF_NAME#se-}" \
+            --generate-notes ${prerelease}
