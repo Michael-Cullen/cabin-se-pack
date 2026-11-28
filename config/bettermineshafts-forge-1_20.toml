@@ -19,7 +19,7 @@
 		# Chance of an ore deposit being cobblestone only.
 		# Default: 50
 		#Range: 0 ~ 100
-		"Cobble Spawn Chance (Empty Deposit)" = 50
+		"Cobble Spawn Chance (Empty Deposit)" = 57
 		# Chance of an ore deposit containing coal.
 		# Default: 20
 		#Range: 0 ~ 100
@@ -31,7 +31,7 @@
 		# Chance of an ore deposit containing redstone.
 		# Default: 7
 		#Range: 0 ~ 100
-		"Redstone Spawn Chance" = 7
+		"Redstone Spawn Chance" = 0
 		# Chance of an ore deposit containing gold.
 		# Default: 7
 		#Range: 0 ~ 100
