@@ -2,6 +2,14 @@
 
 Versions are `SE vMAJOR.MINOR.PATCH`, tagged `se-vX.Y.Z`. Before 1.0, `0.0.x` is an untested candidate and `0.x.0` is a batch that passed its checks. `CHANGELOG.md` is upstream CABIN's.
 
+## [0.0.4] (unreleased): biome pass
+
+World generation (biomes only). Needs a new world: existing chunks keep their old biomes.
+
+- **Added:** Geophilic 3.7 (reworks 29 vanilla biomes in place, birch and dark forest among them), Pufferfish's Biome Dither 1.0.0 (ground cover frays across biome borders). Both pinned.
+- **Configs:** `config/biomesoplenty/biome_toggles.json` (wasteland and ominous woods off: they fall back to desert, mangrove swamp, river and stony shore, and to coniferous forest), `config/terrablender.toml` (`overworld_region_size` 5 → 6).
+- Builds on 0.0.3 with the YUNG's mineshaft redstone fix.
+
 ## [0.0.3] (unreleased): Batch 1, the land
 
 World generation. Needs a new world.
