@@ -2,6 +2,16 @@
 
 Versions are `SE vMAJOR.MINOR.PATCH`, tagged `se-vX.Y.Z`. Before 1.0, `0.0.x` is an untested candidate and `0.x.0` is a batch that passed its checks. `CHANGELOG.md` is upstream CABIN's.
 
+## [0.2.0] (2026-12-03): Batch 1 passed
+
+Release of candidate 0.0.4, unchanged: Batch 1 (0.0.3) and the biome pass (0.0.4). Tested in a new world on 2026-12-02. World generation changed, so it needs a new world.
+
+- **Known issue:** spruce trees are sometimes cut off flat at a biome border. The fix comes before the world-gen freeze.
+
+## [0.1.0] (2026-12-03): Batch 0 passed
+
+Release of candidate 0.0.2, unchanged. Its contents are listed under 0.0.2 and 0.0.1 below.
+
 ## [0.0.4] (unreleased): biome pass
 
 World generation (biomes only). Needs a new world: existing chunks keep their old biomes.
