@@ -2,6 +2,10 @@
 
 Versions are `SE vMAJOR.MINOR.PATCH`, tagged `se-vX.Y.Z`. Before 1.0, `0.0.x` is an untested candidate and `0.x.0` is a batch that passed its checks. `CHANGELOG.md` is upstream CABIN's.
 
+## [0.1.0] (2026-12-03): Batch 0 passed
+
+Release of candidate 0.0.2, unchanged. Its contents are listed under 0.0.2 and 0.0.1 below.
+
 ## [0.0.2] (unreleased): Batch 0, the baseline
 
 Safety and performance bumps. No gameplay changes.

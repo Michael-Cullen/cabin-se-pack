@@ -1,6 +1,6 @@
 {
     "name": "CABIN Saluki Edition",
-    "version": "0.0.2",
+    "version": "0.1.0",
     "description": "A fork of CABIN (Create: Above and Beyond In Newer) by Pansmith, for one long-lived shared world",
     "author": "Michael Cullen (fork); Pansmith (CABIN)",
     "overrides": [
