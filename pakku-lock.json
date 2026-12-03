@@ -460,6 +460,7 @@
             "id": {
                 "curseforge": "419699"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -2134,7 +2135,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "entityculling-forge-1.9.5-mc1.20.1.jar",
+                    "file_name": "entityculling-forge-1.12.2-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2142,16 +2143,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7396/677/entityculling-forge-1.9.5-mc1.20.1.jar",
-                    "id": "7396677",
+                    "url": "https://edge.forgecdn.net/files/9752/253/entityculling-forge-1.12.2-mc1.20.1.jar",
+                    "id": "9752253",
                     "parent_id": "448233",
                     "hashes": {
-                        "sha1": "524be2ed63e9f131a17393ead67cd3fddc97ca2b",
-                        "md5": "9de621a952ae3f73774bad91e6f4c718"
+                        "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9",
+                        "md5": "6045775eec1883af1cbf02fe98235ec4"
                     },
                     "required_dependencies": [],
-                    "size": 1569588,
-                    "date_published": "2025-12-30T15:25:59.370Z"
+                    "size": 1529393,
+                    "date_published": "2026-11-22T14:39:30.317Z"
                 }
             ]
         },
@@ -3395,7 +3396,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "ImmediatelyFast-Forge-1.5.3+1.20.4.jar",
+                    "file_name": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.1",
@@ -3407,16 +3408,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7313/94/ImmediatelyFast-Forge-1.5.3+1.20.4.jar",
-                    "id": "7313094",
+                    "url": "https://edge.forgecdn.net/files/8348/481/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+                    "id": "8348481",
                     "parent_id": "686911",
                     "hashes": {
-                        "sha1": "d4695d013e9da7089e2906db3f56bc5398e478e2",
-                        "md5": "1e5278b2585bab1db76d4b1ab61e82c1"
+                        "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2",
+                        "md5": "4d776686d7da62146099484b8c9e14af"
                     },
                     "required_dependencies": [],
-                    "size": 426980,
-                    "date_published": "2025-12-09T20:19:33.393Z"
+                    "size": 532063,
+                    "date_published": "2026-06-30T21:37:05.073Z"
                 }
             ]
         },
@@ -3742,7 +3743,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "kubejs-forge-2001.6.5-build.16.jar",
+                    "file_name": "kubejs-forge-2001.6.5-build.26.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3750,19 +3751,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/5853/326/kubejs-forge-2001.6.5-build.16.jar",
-                    "id": "5853326",
+                    "url": "https://edge.forgecdn.net/files/8020/595/kubejs-forge-2001.6.5-build.26.jar",
+                    "id": "8020595",
                     "parent_id": "238086",
                     "hashes": {
-                        "sha1": "93fcf0eacc5dc08a4f719eaaed1dc93f0dc80f66",
-                        "md5": "f4c6924bef764748d26ee51e4d4c0b00"
+                        "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+                        "md5": "64ee6615f19fb9b2b11fee8b7385eaaf"
                     },
                     "required_dependencies": [
                         "416294",
                         "419699"
                     ],
-                    "size": 1654660,
-                    "date_published": "2024-10-28T09:20:33.537Z"
+                    "size": 1658792,
+                    "date_published": "2026-05-01T10:43:20.410Z"
                 }
             ]
         },
@@ -3868,7 +3869,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "kubejs-thermal-2001.1.10-build.2.jar",
+                    "file_name": "kubejs-thermal-2001.1.10-build.5.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3876,19 +3877,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/5002/992/kubejs-thermal-2001.1.10-build.2.jar",
-                    "id": "5002992",
+                    "url": "https://edge.forgecdn.net/files/8043/140/kubejs-thermal-2001.1.10-build.5.jar",
+                    "id": "8043140",
                     "parent_id": "421694",
                     "hashes": {
-                        "sha1": "bace9e49302c3ef2a23b4522ea37b9c78ccf8770",
-                        "md5": "e6e3566d49694f300281482fba0fed5f"
+                        "sha1": "b18e0b08daf4f2d83af0439448b61d2a036e604a",
+                        "md5": "daf89047d31afad49ce193e170dfdabd"
                     },
                     "required_dependencies": [
-                        "238086",
-                        "69163"
+                        "69163",
+                        "238086"
                     ],
-                    "size": 25754,
-                    "date_published": "2024-01-02T22:06:44.130Z"
+                    "size": 27872,
+                    "date_published": "2026-05-05T13:02:31.577Z"
                 }
             ]
         },
@@ -3988,24 +3989,25 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "lithostitched-forge-1.20.1-1.4.11.jar",
+                    "file_name": "lithostitched-forge-1.20.1-1.4.12.jar",
                     "mc_versions": [
-                        "1.20.1"
+                        "1.20.1",
+                        "1.20"
                     ],
                     "loaders": [
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6742/615/lithostitched-forge-1.20.1-1.4.11.jar",
-                    "id": "6742615",
+                    "url": "https://edge.forgecdn.net/files/9486/341/lithostitched-forge-1.20.1-1.4.12.jar",
+                    "id": "9486341",
                     "parent_id": "936015",
                     "hashes": {
-                        "sha1": "d1a755de84ee5d8910ff1e65e815473056e93ece",
-                        "md5": "3c596bbc1b5f769f22be751e9c21a6c8"
+                        "sha1": "c8a23f9c1975f11a8d10110aa862251a6043db78",
+                        "md5": "9459f7128b85631020a59e6447ed21a7"
                     },
                     "required_dependencies": [],
-                    "size": 476347,
-                    "date_published": "2025-07-07T23:21:45.877Z"
+                    "size": 480788,
+                    "date_published": "2026-11-07T04:27:15.593Z"
                 }
             ]
         },
@@ -4213,7 +4215,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-forge-5.26.2+mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.28.9-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4221,16 +4223,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7515/215/modernfix-forge-5.26.2+mc1.20.1.jar",
-                    "id": "7515215",
+                    "url": "https://edge.forgecdn.net/files/9861/334/modernfix-forge-5.28.9-mc1.20.1.jar",
+                    "id": "9861334",
                     "parent_id": "790626",
                     "hashes": {
-                        "sha1": "0adfc122e9f632d8847688c4c3ed20a1af182afa",
-                        "md5": "61332114c9c317080faaf35f8183d67b"
+                        "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+                        "md5": "c46ac369764c1b0b09d3602f64dae20b"
                     },
                     "required_dependencies": [],
-                    "size": 826829,
-                    "date_published": "2026-01-24T01:51:57.657Z"
+                    "size": 1045690,
+                    "date_published": "2026-11-28T02:07:13.210Z"
                 }
             ]
         },
@@ -4491,6 +4493,43 @@
                     "required_dependencies": [],
                     "size": 215119,
                     "date_published": "2023-08-19T13:57:24.937Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "y9TyFg1M2rzWuBKe",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "neruina"
+            },
+            "name": {
+                "curseforge": "Neruina - Ticking Entity Fixer"
+            },
+            "id": {
+                "curseforge": "851046"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "neruina-3.3.5+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9220/570/neruina-3.3.5+1.20.1-forge.jar",
+                    "id": "9220570",
+                    "parent_id": "851046",
+                    "hashes": {
+                        "sha1": "12cea1380f341863361c6072597a3e84a1428314",
+                        "md5": "07d8a0f5a05f9a94e1c76b8da1887fef"
+                    },
+                    "required_dependencies": [],
+                    "size": 1486117,
+                    "date_published": "2026-10-17T09:02:09.260Z"
                 }
             ]
         },
@@ -5500,49 +5539,6 @@
                     "required_dependencies": [],
                     "size": 135147,
                     "date_published": "2023-12-06T07:20:11.523Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "3uSUwT4LjqG8NGyf",
-            "pakku_links": [
-                "JaVV6sF7o1XthGEG",
-                "6U64utNAQtVlae6k"
-            ],
-            "type": "MOD",
-            "slug": {
-                "curseforge": "simple-discord-rich-presence"
-            },
-            "name": {
-                "curseforge": "Simple Discord Rich Presence (Forge /  Fabric)"
-            },
-            "id": {
-                "curseforge": "334853"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "SimpleDiscordRichPresence-forge-4.0.3-build.40+mc1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/4964/550/SimpleDiscordRichPresence-forge-4.0.3-build.40+mc1.20.1.jar",
-                    "id": "4964550",
-                    "parent_id": "334853",
-                    "hashes": {
-                        "sha1": "f56b1d7e02c25e2e0c91ef9b51ed10ceb492a0d4",
-                        "md5": "8ba6c024a9affa595738a26205ddf52f"
-                    },
-                    "required_dependencies": [
-                        "348521",
-                        "419699"
-                    ],
-                    "size": 1198997,
-                    "date_published": "2023-12-17T22:09:26.180Z"
                 }
             ]
         },
@@ -6957,6 +6953,43 @@
                     "required_dependencies": [],
                     "size": 201743,
                     "date_published": "2024-01-27T07:23:30.780Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "197kOwuicD6kJEj7",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "spark"
+            },
+            "name": {
+                "curseforge": "spark"
+            },
+            "id": {
+                "curseforge": "361579"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "spark-1.10.53-forge.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar",
+                    "id": "4738952",
+                    "parent_id": "361579",
+                    "hashes": {
+                        "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+                        "md5": "95dcd3b5400cc5eb5d0478a744e6ef98"
+                    },
+                    "required_dependencies": [],
+                    "size": 3114590,
+                    "date_published": "2023-09-05T08:02:20.050Z"
                 }
             ]
         }
